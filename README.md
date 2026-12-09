@@ -6,7 +6,7 @@ Explore the GREP styles and document details behind an InDesign layout.
 
 Generate a searchable, self-contained HTML report with paragraph-style GREP rules, character formatting, expression matches, and a whole-document inventory.
 
-[Download v1.0.1](https://github.com/JeremyLHoward/Document-and-GREP-Report/releases/latest) · [Project page](https://jeremylhoward.github.io/document-and-grep-report/)
+[Download v1.0.2](https://github.com/JeremyLHoward/Document-and-GREP-Report/releases/latest) · [Project page](https://jeremylhoward.github.io/document-and-grep-report/)
 
 ## Showcase
 
@@ -44,17 +44,17 @@ Document & GREP Report brings those rules into one browser report, alongside inf
 ### Install
 
 1. Open the [latest release](https://github.com/JeremyLHoward/Document-and-GREP-Report/releases/latest).
-2. Under **Assets**, download **Document-and-GREP-Report_v1.0.1.zip** and unzip it.
+2. Under **Assets**, download **Document-and-GREP-Report_v1.0.2.zip** and unzip it.
 3. In InDesign, open **Window > Utilities > Scripts**.
 4. Right-click the **User** folder and choose **Reveal in Finder** on macOS or **Reveal in Explorer** on Windows.
-5. Put `Document-and-GREP-Report_v1.0.1.jsxbin` in the **Scripts Panel** folder that opens.
+5. Put `Document-and-GREP-Report_v1.0.2.jsxbin` in the **Scripts Panel** folder that opens.
 
 Use the packaged release ZIP; it includes the compiled script, instructions, and license notices. You do not need to install the report fonts separately.
 
 ### Generate a report
 
 1. Open the InDesign document you want to inspect.
-2. Double-click **Document-and-GREP-Report_v1.0.1.jsxbin** in the Scripts panel.
+2. Double-click **Document-and-GREP-Report_v1.0.2.jsxbin** in the Scripts panel.
 3. Choose the paragraph styles to include. Use **Select All**, **Select with GREP rules**, or **Deselect All** to adjust the selection.
 4. Click **Save report…** and choose a location for the HTML file.
 5. Let the document inventory and GREP usage scans finish. The report opens in your default browser when possible; otherwise, open the saved HTML file yourself.
@@ -89,7 +89,7 @@ Available inventory details depend on what your InDesign version exposes. Large 
 
 ## Release contents
 
-- `Document-and-GREP-Report_v1.0.1.jsxbin` — the compiled InDesign script
+- `Document-and-GREP-Report_v1.0.2.jsxbin` — the compiled InDesign script
 - `README.md` — installation and usage instructions
 - `CHANGELOG.md` — release history
 - `LICENSE` — the script’s MIT License

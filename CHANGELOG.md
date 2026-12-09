@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.2 — 2026-12-09
+
+- Match the Markdown Importer's compact branding with a 5-point top margin in dialogs and progress windows.
+- Remove unused multiline instruction height and use an 8-point gap above the paragraph-style list.
+- Keep the style picker wide enough for its one-line instruction.
+
 ## v1.0.1 — 2026-12-09
 
 - Add Jeremy Howard's byline, website, and version to the style chooser and both scan progress windows.
