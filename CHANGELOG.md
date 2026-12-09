@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.1 — 2026-12-09
+
+- Add Jeremy Howard's byline, website, and version to the style chooser and both scan progress windows.
+- Add matching branding to informational, warning, error, and report-replacement dialogs.
+- Identify the author in the native report save dialog title.
+
 ## v1.0.0 — 2026-12-07
 
 First public release.
